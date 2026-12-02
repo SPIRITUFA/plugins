@@ -33,7 +33,7 @@ proxies:
 - name: '🇵🇱 PL AWG llimonix'
   type: wireguard
   private-key: M5GPNAbBmWwaVr+whA/gr+ORbNGrSmKKM1wT6UlOvus=
-  server: pl.tribukvy.ltd
+  server: pl.llimonix.pw
   port: 859
   ip: 172.16.0.2
   ipv6: 2606:4700:110:8c2b:2f54:afa0:2eb2:f88
@@ -64,7 +64,7 @@ proxies:
 - name: '🇱🇻 LV AWG llimonix'
   type: wireguard
   private-key: GE21rAmyu5lX5pu14cIqq/DGRjE8RR8kpFSGVASV13o=
-  server: lv.tribukvy.ltd
+  server: lv.llimonix.pw
   port: 4500
   ip: 172.16.0.2
   ipv6: 2606:4700:110:8512:1635:d90:f33e:78f8
